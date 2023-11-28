@@ -1,6 +1,4 @@
-# __**What does the mod add?**__
-
-Currently the mod adds spells, abilities, drive forms, shotlocks, and Keyblade(s).
+Currently the mod adds spells, abilities, drive forms, shotlocks, and Keyblade(s). I plan to add more as I learn more about Java Coding and experiment with features.
 
 ## Spells
 * Haste
