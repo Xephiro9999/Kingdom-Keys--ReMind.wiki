@@ -2,7 +2,7 @@
 
 Currently the mod adds spells, abilities, drive forms, shotlocks, and Keyblade(s).
 
-## Spells:
+## Spells
 * Haste
 * Slow
 * Holy
@@ -13,19 +13,19 @@ Currently the mod adds spells, abilities, drive forms, shotlocks, and Keyblade(s
 * Auto-Life
 * Ultima
 
-## Abilities:
+## Abilities
 
-### Action Abilities:
+### Action Abilities
 * Dark Passage
 * Rage Awakened _(Grants Access to Rage Form)_
 * Dark Power _(Grants Access to Dark Mode)_
 * Way to Light _(Grants Access to Light Form)_
 
-### Growth Abilities:
+### Growth Abilities
 * Light Step - **WIP**
 * Dark Step - **WIP**
 
-### Support Abilities:
+### Support Abilities
 * Light Boost
 * Darkness Boost
 * Adrenaline
@@ -33,13 +33,13 @@ Currently the mod adds spells, abilities, drive forms, shotlocks, and Keyblade(s
 * Light Within _(Light Form Exclusive)_
 * Darkness Within _(Dark Mode Exclusive)_
 
-## Forms:
+## Forms
 
 * Light Form
 * Dark Mode
 * Rage Form
 
-## Shotlocks:
+## Shotlocks
 * Flame Salvo
 * Bubble Blaster
 * Thunderstorm
