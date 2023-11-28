@@ -1,5 +1,3 @@
-# Spells
-
 The mod adds various new spells that can be crafted. I highly recommend the use of JEI (Just Enough Items) to learn how to craft them. 
 
 ### Haste/Hastera/Hastega
