@@ -32,3 +32,17 @@ _Scales with Darkness Boost ability._
 Fires a exploding projectile that causes massive damage. Comet is a single projectile while Meteor is MANY projectiles with a random trajectory. 
 
 _Scales with Darkness Boost ability._
+
+### Balloon/Balloonra/Balloonga
+Unleashes bouncing projectiles. The higher the level of the spell, the more projectiles. In the case of Balloonga, one giant balloon bounces out and explodes into smaller balloons.
+
+_Scales with Water Boost ability._
+
+### Berserk/Berserkra/Berserkga
+Grants a temporary strength boost. Can be cast on your party members and scales via level of the spell. 
+
+### Auto-Life
+Grants the user with an effect that saves them from Death. There is not a time limit and can only be cast once per person/ally.
+
+### Ultima
+Unleashes a devastating explosion that expands and destroys all that come into contact. 
