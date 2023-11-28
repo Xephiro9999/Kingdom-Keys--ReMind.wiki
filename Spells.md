@@ -27,3 +27,8 @@ _Scales with Light Boost ability._
 A Dark-based projectile that explodes upon contact. (It does not destroy blocks.) Explosion radius increases the higher level of Ruin. 
 
 _Scales with Darkness Boost ability._
+
+### Comet/Meteor
+Fires a exploding projectile that causes massive damage. Comet is a single projectile while Meteor is MANY projectiles with a random trajectory. 
+
+_Scales with Darkness Boost ability._
